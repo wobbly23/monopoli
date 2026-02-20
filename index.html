@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monopoli Web - Versi Lengkap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div id="game-board"></div>
+
+        <div class="controls-container">
+            <h1>Monopoli</h1>
+            <div id="player-info">
+                <div class="player-display" id="player-0-display">
+                    <h3><span id="player-0-name"></span></h3>
+                    <p>Uang: $<span id="player-0-money"></span></p>
+                </div>
+                <div class="player-display" id="player-1-display">
+                    <h3><span id="player-1-name"></span></h3>
+                    <p>Uang: $<span id="player-1-money"></span></p>
+                </div>
+            </div>
+
+            <div class="dice-area">
+                <h3>Giliran: <span id="current-player-name"></span></h3>
+                <div class="dice">
+                    <div class="die" id="die-1">1</div>
+                    <div class="die" id="die-2">1</div>
+                </div>
+                <button id="roll-dice-btn">Lempar Dadu!</button>
+            </div>
+
+             <div class="log-area">
+                <h4>Log Aktivitas</h4>
+                <div id="log-container">
+                    <ul id="game-log"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-overlay" class="hidden">
+        <div id="modal-content">
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+            <button id="modal-close-btn">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
